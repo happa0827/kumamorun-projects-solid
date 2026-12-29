@@ -40,7 +40,7 @@ export default defineConfig({
     // `extensions` makes @solidjs/vite-plugin also compile the `?pick=` route
     // modules the fileRoutes plugin emits (their ids end in a query string).
     solid({
-      start: true,
+      start: { middleware: "./src/middleware.ts" },
       ssr: true,
       serverFunctions: true,
       extensions: [".jsx", ".tsx"],
