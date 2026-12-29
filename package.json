@@ -1,17 +1,25 @@
 {
-  "name": "example-basic",
+  "name": "kumamorun-projects",
   "version": "0.0.0",
+  "private": true,
   "description": "",
+  "license": "MIT",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "serve": "vite preview",
-    "test": "vitest",
-    "lint": "oxlint src",
-    "start": "node --env-file-if-exists=.env dist/server/node.js"
+    "dev": "vp dev",
+    "build": "vp build",
+    "serve": "vp preview",
+    "test": "vp test",
+    "lint": "vp lint src",
+    "start": "node --env-file-if-exists=.env dist/server/node.js",
+    "prepare": "vp config"
   },
-  "license": "MIT",
+  "dependencies": {
+    "@solidjs/meta": "^2.0.0",
+    "@solidjs/router": "^2.0.0",
+    "@solidjs/web": "^2.0.0",
+    "solid-js": "^2.0.0"
+  },
   "devDependencies": {
     "@solidjs/diagnostics": "^2.0.0",
     "@solidjs/start-devtools": "^1.0.0-next.4",
@@ -21,15 +29,11 @@
     "eslint-plugin-solid": "~0.20.0",
     "filesystem-routing": "0.5.0",
     "jsdom": "^31.0.0",
-    "oxlint": "~1.92.0",
     "typescript": "^7.0.2",
-    "vite": "^8.1.5",
-    "vitest": "^5.0.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0",
+    "vite-plus": "1.9.0"
   },
-  "dependencies": {
-    "@solidjs/meta": "^2.0.0",
-    "@solidjs/router": "^2.0.0",
-    "@solidjs/web": "^2.0.0",
-    "solid-js": "^2.0.0"
+  "overrides": {
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.0"
   }
 }
