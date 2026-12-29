@@ -1,16 +1,33 @@
 import { fileRoutes } from "filesystem-routing/vite";
 import { defineConfig, lazyPlugins } from "vite-plus";
 import solid from "@solidjs/vite-plugin";
+import solidV2 from "eslint-plugin-solid/configs/v2";
 
 export default defineConfig({
   staged: {
     "*": "vp check --fix",
   },
-  fmt: {},
+  fmt: {
+    ignorePatterns: [
+      ".devbox/**",
+      ".wrangler/**",
+      "dist/**",
+      "file-routes.d.ts",
+      "worker-configuration.d.ts",
+    ],
+  },
   lint: {
-    jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
-    rules: { "vite-plus/prefer-vite-plus-imports": "error" },
+    jsPlugins: ["eslint-plugin-solid", { name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
+    rules: { ...solidV2.rules, "vite-plus/prefer-vite-plus-imports": "error" },
     options: { typeAware: true, typeCheck: true },
+    settings: solidV2.settings,
+    ignorePatterns: [
+      ".devbox/**",
+      ".wrangler/**",
+      "dist/**",
+      "file-routes.d.ts",
+      "worker-configuration.d.ts",
+    ],
   },
   // Turnkey client mode: no index.html and no mount file — the plugin generates
   // the entries around src/App.tsx (wrapped in src/Document.tsx) and `vite build`
