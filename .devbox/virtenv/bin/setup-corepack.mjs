@@ -1,0 +1,1 @@
+/home/happa0827/projects/kumamorun-solid/solid/.devbox/virtenv/nodejs/bin/setup-corepack.mjs

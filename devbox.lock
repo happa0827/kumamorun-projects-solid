@@ -1,0 +1,82 @@
+{
+  "lockfile_version": "1",
+  "packages": {
+    "bun@latest": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#bun",
+      "source": "devbox-search",
+      "version": "1.4.5",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/wdnyaxrsvnjr4rh21slndp0j1rb0m5n5-bun-1.4.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/wdnyaxrsvnjr4rh21slndp0j1rb0m5n5-bun-1.4.5"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/f630614aijglkid765r5mnjv66vzr29v-bun-1.4.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/f630614aijglkid765r5mnjv66vzr29v-bun-1.4.5"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/c4559y30sk1q635c7j9al4zxcv6my8i2-bun-1.4.5",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/c4559y30sk1q635c7j9al4zxcv6my8i2-bun-1.4.5"
+        }
+      }
+    },
+    "nodejs@latest": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "plugin_version": "0.0.6",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#nodejs",
+      "source": "devbox-search",
+      "version": "26.15.1",
+      "systems": {
+        "aarch64-darwin": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/38zxpgf3xgsgr3hayqaaf983zx3hipg7-nodejs-26.15.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/38zxpgf3xgsgr3hayqaaf983zx3hipg7-nodejs-26.15.1"
+        },
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/8r6ppkrkv9q5pdfh69fns6rr5kf7r7vf-nodejs-26.15.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/8r6ppkrkv9q5pdfh69fns6rr5kf7r7vf-nodejs-26.15.1"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/qf5ycki3zv1d7w8irfwjz6jps6cwnvh9-nodejs-26.15.1",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/qf5ycki3zv1d7w8irfwjz6jps6cwnvh9-nodejs-26.15.1"
+        }
+      }
+    }
+  }
+}
