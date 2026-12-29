@@ -5,6 +5,9 @@ import solidV2 from "eslint-plugin-solid/configs/v2";
 import { cloudflare } from "@cloudflare/vite-plugin";
 
 export default defineConfig({
+  resolve: {
+    tsconfigPaths: true,
+  },
   staged: {
     "*": "vp check --fix",
   },
