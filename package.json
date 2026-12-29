@@ -8,10 +8,13 @@
   "scripts": {
     "dev": "vp dev",
     "build": "vp build",
-    "serve": "vp preview",
+    "preview": "vp preview",
     "test": "vp test",
     "lint": "vp lint src",
-    "start": "node --env-file-if-exists=.env dist/server/node.js",
+    "fmt": "vp fmt",
+    "check": "vp check",
+    "deploy": "cf deploy",
+    "deploy:check": "cf deploy --dry-run",
     "prepare": "vp config"
   },
   "dependencies": {
@@ -21,11 +24,13 @@
     "solid-js": "^2.0.0"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "2",
     "@solidjs/diagnostics": "^2.0.0",
     "@solidjs/start-devtools": "^1.0.0-next.4",
     "@solidjs/testing-library": "^1.0.0-rc.2",
     "@solidjs/vite-plugin": "^3.0.0",
     "@testing-library/jest-dom": "^7.0.0",
+    "cf": "^1.4.0",
     "eslint-plugin-solid": "~0.20.0",
     "filesystem-routing": "0.5.0",
     "jsdom": "^31.0.0",

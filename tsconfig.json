@@ -17,5 +17,7 @@
     "strict": true,
     "skipLibCheck": true,
     "types": ["vite/client"]
-  }
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".cloudflare/types"],
+  "exclude": ["node_modules", "dist", ".devbox", ".wrangler"]
 }

@@ -2,6 +2,7 @@ import { fileRoutes } from "filesystem-routing/vite";
 import { defineConfig, lazyPlugins } from "vite-plus";
 import solid from "@solidjs/vite-plugin";
 import solidV2 from "eslint-plugin-solid/configs/v2";
+import { cloudflare } from "@cloudflare/vite-plugin";
 
 export default defineConfig({
   staged: {
@@ -14,6 +15,7 @@ export default defineConfig({
       "dist/**",
       "file-routes.d.ts",
       "worker-configuration.d.ts",
+      ".cloudflare/**",
     ],
   },
   lint: {
@@ -27,21 +29,24 @@ export default defineConfig({
       "dist/**",
       "file-routes.d.ts",
       "worker-configuration.d.ts",
+      ".cloudflare/**",
     ],
   },
   // Turnkey client mode: no index.html and no mount file — the plugin generates
   // the entries around src/App.tsx (wrapped in src/Document.tsx) and `vite build`
   // prerenders the shell into a purely static dist/client.
   plugins: lazyPlugins(() => [
+    cloudflare(),
     // `extensions` makes @solidjs/vite-plugin also compile the `?pick=` route
     // modules the fileRoutes plugin emits (their ids end in a query string).
     solid({
-      start: { nodeServer: true },
+      start: true,
       ssr: true,
+      serverFunctions: true,
       extensions: [".jsx", ".tsx"],
       diagnostics: true,
     }),
-    fileRoutes({ types: true }),
+    fileRoutes({ types: true, httpMethods: true }),
   ]),
   server: {
     port: 3000,

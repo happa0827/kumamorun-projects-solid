@@ -32,5 +32,6 @@ Thumbs.db
 .devbox/
 
 # Cloudflare
+.cloudflare
 .dev.vars
 .dev.vars.*
