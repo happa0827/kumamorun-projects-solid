@@ -2,14 +2,7 @@
 
 @import "tailwindcss";
 @import "./solid-ui.css";
-
-@theme inline {
-  --font-sans:
-    "Geist Variable", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Noto Sans JP",
-    "Noto Sans CJK JP", "Meiryo", system-ui, sans-serif;
-
-  --font-heading: var(--font-sans);
-}
+@import "./tokens.css";
 
 @layer base {
   html {

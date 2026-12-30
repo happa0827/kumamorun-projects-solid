@@ -116,6 +116,52 @@ export default function UIPreview() {
             <p class="text-sm text-muted-foreground">2026年12月29日 / 1234567890</p>
           </CardContent>
         </Card>
+        <Card>
+          <CardHeader>
+            <CardTitle>Semantic Colors</CardTitle>
+
+            <CardDescription>状態を表すデザイントークン</CardDescription>
+          </CardHeader>
+
+          <CardContent class="space-y-3">
+            <div class="rounded-lg bg-success-subtle p-4 text-success">
+              プロジェクトを保存しました。
+            </div>
+
+            <div class="rounded-lg bg-warning-subtle p-4 text-warning">
+              ストレージの空き容量が少なくなっています。
+            </div>
+
+            <div class="rounded-lg bg-info-subtle p-4 text-info">
+              新しいアップデートがあります。
+            </div>
+
+            <div class="rounded-lg bg-destructive/10 p-4 text-destructive">
+              プロジェクトの保存に失敗しました。
+            </div>
+          </CardContent>
+        </Card>
+
+        <Card>
+          <CardHeader>
+            <CardTitle>Design Tokens</CardTitle>
+
+            <CardDescription>タイポグラフィの確認</CardDescription>
+          </CardHeader>
+
+          <CardContent class="space-y-4">
+            <h2 class="text-page-title">ページタイトル</h2>
+
+            <h3 class="text-section-title">セクションタイトル</h3>
+
+            <p class="text-body">
+              日本語の本文を読みやすく表示します。
+              行間や文字サイズを共通のデザイントークンで管理しています。
+            </p>
+
+            <p class="text-caption text-muted-foreground">補足情報やタイムスタンプ</p>
+          </CardContent>
+        </Card>
       </div>
     </main>
   );
