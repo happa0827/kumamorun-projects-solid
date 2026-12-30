@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/dialog";
 
 import { APP_NAME } from "@/shared/constants/app";
+import ThemeSwitcher from "@/components/layout/ThemeSwitcher";
 
 export default function UIPreview() {
   const [count, setCount] = createSignal(0);
@@ -24,14 +25,17 @@ export default function UIPreview() {
       <Title>{`UI Preview - ${APP_NAME}`}</Title>
 
       <div class="mx-auto max-w-3xl space-y-8 px-6 py-12">
-        <header class="space-y-2">
-          <p class="text-sm font-medium text-muted-foreground">{APP_NAME}</p>
+        <header class="flex flex-wrap items-center justify-between gap-4">
+          <div class="space-y-2">
+            <p class="text-sm font-medium text-muted-foreground">{APP_NAME}</p>
 
-          <h1 class="text-3xl font-bold tracking-tight">UI Preview</h1>
+            <h1 class="text-3xl font-bold tracking-tight">UI Preview</h1>
 
-          <p class="text-muted-foreground">Solid UI / Nova / Tailwind CSS</p>
+            <p class="text-muted-foreground">Solid UI / Nova / Tailwind CSS</p>
+          </div>
+
+          <ThemeSwitcher />
         </header>
-
         <Card>
           <CardHeader>
             <CardTitle>Button</CardTitle>
