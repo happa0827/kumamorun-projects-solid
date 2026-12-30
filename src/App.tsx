@@ -1,19 +1,17 @@
 import { Title } from "@solidjs/meta";
 import { Loading } from "solid-js";
-import { paths, Router } from "./router";
-import "./App.css";
+import { Router } from "./router";
+import { APP_NAME } from "@/shared/constants/app";
+import "@/styles/global.css";
 
 export default function App() {
   return (
     <Router>
       {(props) => (
         <>
-          <Title>Solid App</Title>
-          <nav>
-            <a href={paths()}>Home</a>
-            <a href={paths.users()}>Users</a>
-          </nav>
-          <Loading fallback={<main>Loading…</main>}>{props.children}</Loading>
+          <Title>{APP_NAME}</Title>
+
+          <Loading fallback={<main>読み込み中...</main>}>{props.children}</Loading>
         </>
       )}
     </Router>

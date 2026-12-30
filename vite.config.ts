@@ -3,6 +3,7 @@ import { defineConfig, lazyPlugins } from "vite-plus";
 import solid from "@solidjs/vite-plugin";
 import solidV2 from "eslint-plugin-solid/configs/v2";
 import { cloudflare } from "@cloudflare/vite-plugin";
+import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   resolve: {
@@ -40,6 +41,7 @@ export default defineConfig({
   // prerenders the shell into a purely static dist/client.
   plugins: lazyPlugins(() => [
     cloudflare(),
+    tailwindcss(),
     // `extensions` makes @solidjs/vite-plugin also compile the `?pick=` route
     // modules the fileRoutes plugin emits (their ids end in a query string).
     solid({
