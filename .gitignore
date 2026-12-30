@@ -1,5 +1,4 @@
 dist
-.wrangler
 .output
 .vercel
 .netlify
@@ -9,6 +8,12 @@ app.config.timestamp_*.js
 # Environment
 .env
 .env*.local
+!.env.example
+
+# Cloudflare local secret
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
 
 # dependencies
 /node_modules
@@ -33,5 +38,6 @@ Thumbs.db
 
 # Cloudflare
 .cloudflare
+.wrangler
 .dev.vars
 .dev.vars.*

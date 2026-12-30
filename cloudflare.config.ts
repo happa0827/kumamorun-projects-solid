@@ -1,4 +1,4 @@
-import { defineConfig } from "cf/config";
+import { defineConfig, bindings } from "cf/config";
 
 export default defineConfig({
   worker: {
@@ -6,5 +6,9 @@ export default defineConfig({
     entrypoint: "virtual:solid-ssr-handler",
     compatibilityDate: "2026-12-01",
     compatibilityFlags: ["nodejs_compat"],
+
+    env: {
+      BETTER_AUTH_SECRET: bindings.secret(),
+    },
   },
 });
