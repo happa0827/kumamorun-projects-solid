@@ -14,6 +14,23 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 
+import {
+  House,
+  Settings,
+  User,
+  Search,
+  Plus,
+  Trash2,
+  Pencil,
+  Download,
+  CircleCheck,
+  TriangleAlert,
+  Info,
+  CircleX,
+  LoaderCircle,
+  ArrowRight,
+} from "@lucide/solid";
+
 import { APP_NAME } from "@/shared/constants/app";
 import ThemeSwitcher from "@/components/layout/ThemeSwitcher";
 
@@ -160,6 +177,72 @@ export default function UIPreview() {
             </p>
 
             <p class="text-caption text-muted-foreground">補足情報やタイムスタンプ</p>
+          </CardContent>
+        </Card>
+        <Card>
+          <CardHeader>
+            <CardTitle>Icons</CardTitle>
+            <CardDescription>Lucideアイコンの表示確認</CardDescription>
+          </CardHeader>
+
+          <CardContent class="space-y-6">
+            <div class="flex flex-wrap items-center gap-5">
+              <House class="size-5" />
+              <Settings class="size-5" />
+              <User class="size-5" />
+              <Search class="size-5" />
+              <Plus class="size-5" />
+              <Trash2 class="size-5" />
+              <Pencil class="size-5" />
+              <Download class="size-5" />
+            </div>
+
+            <div class="flex flex-wrap items-center gap-5">
+              <CircleCheck class="size-6 text-success" />
+              <TriangleAlert class="size-6 text-warning" />
+              <Info class="size-6 text-info" />
+              <CircleX class="size-6 text-destructive" />
+            </div>
+
+            <div class="flex flex-wrap items-center gap-5">
+              <Settings class="size-3" />
+              <Settings class="size-4" />
+              <Settings class="size-5" />
+              <Settings class="size-6" />
+              <Settings class="size-8" />
+              <Settings class="size-12" />
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+              <Button>
+                <Plus class="size-4" aria-hidden="true" />
+                新規作成
+              </Button>
+
+              <Button variant="outline">
+                <Pencil class="size-4" aria-hidden="true" />
+                編集
+              </Button>
+
+              <Button variant="destructive">
+                <Trash2 class="size-4" aria-hidden="true" />
+                削除
+              </Button>
+
+              <Button variant="secondary">
+                次へ
+                <ArrowRight class="size-4" aria-hidden="true" />
+              </Button>
+
+              <Button disabled>
+                <LoaderCircle class="size-4 motion-safe:animate-spin" aria-hidden="true" />
+                読み込み中
+              </Button>
+
+              <Button variant="outline" size="icon" aria-label="設定">
+                <Settings class="size-4" aria-hidden="true" />
+              </Button>
+            </div>
           </CardContent>
         </Card>
       </div>
