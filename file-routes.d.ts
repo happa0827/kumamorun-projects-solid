@@ -41,6 +41,13 @@ declare module "virtual:file-routes" {
       $$route: FileRouteEagerRef<Pick<typeof import("./src/routes/[...404]"), Extract<"route", keyof typeof import("./src/routes/[...404]")>>>;
     },
     {
+      path: "/api/db-test";
+      page: false;
+      $POST: FileRouteLazyRef<Pick<typeof import("./src/routes/api/db-test"), Extract<"POST", keyof typeof import("./src/routes/api/db-test")>>>;
+      $DELETE: FileRouteLazyRef<Pick<typeof import("./src/routes/api/db-test"), Extract<"DELETE", keyof typeof import("./src/routes/api/db-test")>>>;
+      $$route?: undefined;
+    },
+    {
       path: "/api/health";
       page: false;
       $GET: FileRouteLazyRef<Pick<typeof import("./src/routes/api/health"), Extract<"GET", keyof typeof import("./src/routes/api/health")>>>;

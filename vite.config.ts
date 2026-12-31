@@ -20,6 +20,7 @@ export default defineConfig({
       "file-routes.d.ts",
       "worker-configuration.d.ts",
       ".cloudflare/**",
+      "drizzle/**",
     ],
   },
   lint: {

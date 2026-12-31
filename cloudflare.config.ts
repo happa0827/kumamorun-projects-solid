@@ -1,6 +1,6 @@
-import { defineConfig, bindings } from "cf/config";
+import { bindings, defineConfig } from "cf/config";
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   worker: {
     name: "kumamorun-projects",
     entrypoint: "virtual:solid-ssr-handler",
@@ -9,6 +9,17 @@ export default defineConfig({
 
     env: {
       BETTER_AUTH_SECRET: bindings.secret(),
+
+      DB: bindings.d1(
+        mode === "development"
+          ? {
+              name: "kumamorun-db-local",
+              id: "00000000-0000-4000-8000-000000000001",
+            }
+          : {
+              name: "kumamorun-db",
+            },
+      ),
     },
   },
-});
+}));
