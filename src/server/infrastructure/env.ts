@@ -11,3 +11,13 @@ export function getAuthSecret(): string {
 
   return secret;
 }
+
+export function getAuthUrl(): string {
+  const url = env.BETTER_AUTH_URL;
+
+  if (!url) {
+    throw new Error("BETTER_AUTH_URL is not configured");
+  }
+
+  return url;
+}

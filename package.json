@@ -27,6 +27,7 @@
     "prepare": "vp config"
   },
   "dependencies": {
+    "@better-auth/drizzle-adapter": "^1.7.32",
     "@fontsource-variable/geist": "^5.3.1",
     "@lucide/solid": "^1.97.0",
     "@solidjs/meta": "^2.0.0",
@@ -34,6 +35,7 @@
     "@solidjs/web": "^2.0.0",
     "@ui-sdk/core": "0.1.0-beta.26",
     "@ui-sdk/solid": "0.1.0-beta.26",
+    "better-auth": "^1.7.32",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",

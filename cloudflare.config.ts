@@ -9,6 +9,7 @@ export default defineConfig(({ mode }) => ({
 
     env: {
       BETTER_AUTH_SECRET: bindings.secret(),
+      BETTER_AUTH_URL: bindings.secret(),
 
       DB: bindings.d1(
         mode === "development"
