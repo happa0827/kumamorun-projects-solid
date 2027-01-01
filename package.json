@@ -28,6 +28,7 @@
   },
   "dependencies": {
     "@better-auth/drizzle-adapter": "^1.7.32",
+    "@better-auth/passkey": "1.7.32",
     "@fontsource-variable/geist": "^5.3.1",
     "@lucide/solid": "^1.97.0",
     "@solidjs/meta": "^2.0.0",

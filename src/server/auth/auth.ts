@@ -7,13 +7,15 @@ import { getDb } from "@/server/db/client";
 import * as schema from "@/server/db/schema";
 import { getAuthSecret, getAuthUrl } from "@/server/infrastructure/env";
 
-import { authOptions } from "./options";
+import { createAuthOptions } from "./options";
 
 export function getAuth() {
-  return betterAuth({
-    ...authOptions,
+  const baseURL = getAuthUrl();
 
-    baseURL: getAuthUrl(),
+  return betterAuth({
+    ...createAuthOptions(baseURL),
+
+    baseURL,
     basePath: "/api/auth",
 
     secret: getAuthSecret(),
